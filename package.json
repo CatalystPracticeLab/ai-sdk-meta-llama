@@ -1,0 +1,49 @@
+{
+  "name": "@catalystlabs/ai-sdk-provider-meta-llama",
+  "version": "0.1.0",
+  "description": "Meta Llama 4.0 provider for Vercel AI SDK - Access Llama models through the official Meta API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "module": "dist/index.mjs",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CatalystPracticeLab/ai-sdk-meta-llama.git"
+  },
+  "homepage": "https://github.com/CatalystPracticeLab/ai-sdk-meta-llama#readme",
+  "bugs": {
+    "url": "https://github.com/CatalystPracticeLab/ai-sdk-meta-llama/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llama",
+    "meta",
+    "vercel",
+    "ai-sdk",
+    "llm"
+  ],
+  "author": "Catalyst Labs",
+  "license": "MIT",
+  "dependencies": {
+    "@ai-sdk/provider": "*",
+    "@ai-sdk/provider-utils": "*",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "@types/node": "*",
+    "typescript": "*",
+    "ai": "*"
+  },
+  "peerDependencies": {
+    "ai": "*"
+  }
+}
