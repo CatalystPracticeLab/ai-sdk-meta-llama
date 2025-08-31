@@ -17,8 +17,8 @@ The **Meta Llama Provider** for the [Vercel AI SDK](https://sdk.vercel.ai/) enab
 - 🔧 **Tool Calling**: Built-in function calling support
 - 📡 **Streaming**: Real-time token streaming with SSE
 - 💰 **Token Usage Tracking**: Monitor input/output token consumption
-- 🔄 **OpenAI Compatibility**: Works with OpenAI-style API format
 - ⚡ **Type Safety**: Full TypeScript support with proper types
+- 🔌 **Vercel AI SDK Compatible**: Drop-in replacement for any AI SDK provider
 
 ## Installation
 
